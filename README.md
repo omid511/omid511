@@ -42,20 +42,28 @@ I design and ship **production AI systems and decision-grade data science**—ta
 
 | Project | What It Solves | Stack & Proof |
 | :--- | :--- | :--- |
-| **[veritas-rag](https://github.com/omid511/veritas-rag)** | Production hybrid RAG engine (SQLite FTS5 + dense RRF + reranking, incremental CRUD, strict refusal gate) — **100% Recall@1, 100% citation groundedness & 100% refusal accuracy** across 38-question ablation | `Python` `FastAPI` `SQLite FTS5` `Eval Harness` |
-| **[docflow-extract](https://github.com/omid511/docflow-extract)** | Client-ready PDF extraction pipeline with tiered native/OCR/VLM routing, math validators & human QA UI — **100% Field F1 & 75% cost reduction** (`$3` vs `$12`/1k docs) with 0 silent bad auto-approvals | `Python` `FastAPI` `Pydantic v2` `Tesseract` `HITL` |
+| **[cite-rag](https://github.com/omid511/cite-rag)** | Production hybrid RAG engine (SQLite FTS5 + dense RRF + reranking, incremental CRUD, strict refusal gate) — **100% Recall@1, 100% citation groundedness & 100% refusal accuracy** across 38-question ablation (`7.1ms` p50) | `Python` `FastAPI` `SQLite FTS5` `Docker CI/CD` |
+| **[pdf-extract-qa](https://github.com/omid511/pdf-extract-qa)** | Client-ready PDF extraction pipeline with tiered native/OCR/VLM routing, math validators & human QA UI — **100% Field F1 & 75% cost reduction** (`$3` vs `$12`/1k docs) with 0 silent bad auto-approvals | `Python` `FastAPI` `Pydantic v2` `Tesseract` `Docker CI/CD` |
 | **[qwen3-1.7b-finetune-customer-support](https://github.com/omid511/qwen3-1.7b-finetune-customer-support)** | Reproducible QLoRA / DoRA fine-tuning pipeline for Qwen3-1.7B customer support with published Hugging Face model | `PyTorch` `TRL` `PEFT` `QLoRA` `HF Hub` |
-| **[ig-sync](https://github.com/omid511/ig-sync)** | Local-first multimodal pipeline turning saved reels & playlists into a searchable knowledge graph and reviewable agent skills | `Python` `Chrome CDP` `Knowledge Graph` `LLM` |
+| **[ig-sync](https://github.com/omid511/ig-sync)** | Local-first multimodal pipeline turning saved reels & playlists into a searchable knowledge graph and reviewable agent skills (**35/35** tests) | `Python` `Chrome CDP` `Knowledge Graph` `LLM` |
 | **[codex-agent-orchestration](https://github.com/omid511/codex-agent-orchestration)** | Token-efficient multi-tier agent hierarchy for background coding tasks, code review, and cost-aware model routing | `Python` `Multi-Agent` `Eval` `Orchestration` |
 
 #### Data Science & Decision Systems
 
 | Project | What It Solves | Stack & Proof |
 | :--- | :--- | :--- |
-| **[revguard-ml](https://github.com/omid511/revguard-ml)** | SaaS churn & retention ROI engine (DuckDB point-in-time mart, calibrated LightGBM, TreeSHAP, HiGHS MILP optimizer) — **0.946 ROC-AUC (`0.014` ECE) & `11.4×` realized retention ROI** (`+20.7%` net ARR vs top-K risk) | `Python` `DuckDB` `LightGBM` `SHAP` `FastAPI` |
-| **[experiment-causal-lab](https://github.com/omid511/experiment-causal-lab)** | Production A/B testing, CUPED & causal uplift workbench — **58.1% variance reduction (2.38× ESS)**, sequential peeking guardrails (`19.2% → 5.4%` Type-I), and **DR-Learner Qini +0.985** (`99.9%` sleeping-dog avoidance) | `Python` `DuckDB` `SciPy` `LightGBM` `Causal ML` |
+| **[saas-churn-roi](https://github.com/omid511/saas-churn-roi)** | SaaS churn & retention ROI engine (DuckDB point-in-time mart, calibrated LightGBM, TreeSHAP, HiGHS MILP optimizer) — **0.946 ROC-AUC (`0.014` ECE) & `11.44×` realized ROI** (`$999k` net ARR, `+20.7%` vs top-K risk) | `Python` `DuckDB` `LightGBM` `SHAP` `Docker CI/CD` |
+| **[ab-causal-bench](https://github.com/omid511/ab-causal-bench)** | Production A/B testing, CUPED & causal uplift workbench — **58.1% variance reduction (2.38× ESS)**, sequential peeking guardrails (`19.2% → 5.4%` Type-I), and **DR-Learner Qini +0.985** (`99.9%` sleeping-dog avoidance) | `Python` `DuckDB` `SciPy` `LightGBM` `Docker CI/CD` |
 | **[operations-queue-triage](https://github.com/omid511/operations-queue-triage)** | Explainable operations queue triage with replay-safe SLA snapshots, auditable decision trails, and interactive Streamlit demo | `Python` `Streamlit` `SLA Analytics` `CI` |
+| **[ultimate-cars-preprocessing](https://github.com/omid511/ultimate-cars-preprocessing)** | Typed data cleaning & unit-normalization pipeline + reproducible EDA notebook for messy automotive specifications | `Python` `Pandas` `Jupyter` `Pytest` |
+
+#### Client Web & Workflow Products
+
+| Project | What It Solves | Stack & Proof |
+| :--- | :--- | :--- |
 | **[inquiry-desk](https://github.com/omid511/inquiry-desk)** | Review-first AI inquiry triage workspace with structured extraction, approval workflows, audit history, and live Vercel demo | `TypeScript` `Next.js` `Supabase` `HITL` |
+| **[maintenance-ops-desk](https://github.com/omid511/maintenance-ops-desk)** | Role-aware maintenance operations desk with auditable lifecycle transitions, tenant/landlord workflows, and live Vercel demo | `TypeScript` `Next.js` `PostgreSQL` `CI` |
+| **[bubblepaw](https://github.com/omid511/bubblepaw)** | Mobile-first local business site for South Austin mobile dog grooming with interactive pricing & WCAG AA design | `TypeScript` `Next.js 16` `Tailwind v4` `Framer Motion` |
 
 ---
 
