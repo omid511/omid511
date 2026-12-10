@@ -2,7 +2,7 @@
 
 # AI Engineer & Data Scientist
 
-I build evaluated AI systems and data products that turn model outputs into decisions. At AIRA, I work on production AI engineering: multilingual retrieval, document understanding, and observable services. M.Sc. in Data Science, Tarbiat Modares University.
+I build evaluated AI systems and data products that turn model outputs into decisions. At AIRA, I work on production AI engineering: multilingual retrieval, document understanding, and observable services. I'm an M.Sc. student in Data Science at Tarbiat Modares University.
 
 [LinkedIn](https://www.linkedin.com/in/omid-mohebkhani/) · [Hugging Face](https://huggingface.co/omid5) · [All repositories](https://github.com/omid511?tab=repositories)
 
