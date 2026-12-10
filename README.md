@@ -10,7 +10,7 @@ I build evaluated AI systems and data products that turn model outputs into deci
 
 | Project | What to look for | Walkthrough |
 | --- | --- | --- |
-| [Citation-First RAG](https://github.com/omid511/cite-rag) | Local policy retrieval with source citations and an explicit refusal path. | [Video](https://github.com/omid511/cite-rag/releases/download/v0.1.1/demo.mp4) |
+| [Citation-First RAG](https://github.com/omid511/cite-rag) | Local policy retrieval with source citations and an explicit refusal path. | [Video](https://github.com/omid511/cite-rag/releases/download/v0.1.2/demo.mp4) |
 | [Invoice Extraction & Review](https://github.com/omid511/pdf-extract-qa) | A degraded scan moves into human review instead of being silently approved. | [Video](https://github.com/omid511/pdf-extract-qa/releases/download/v0.1.1/demo.mp4) |
 | [Qwen3 Customer Support Fine-Tune](https://github.com/omid511/qwen3-1.7b-finetune-customer-support) | Training configuration, a published QLoRA adapter, and offline repository checks. | [Video](https://github.com/omid511/qwen3-1.7b-finetune-customer-support/releases/download/v0.1.0/demo.mp4) |
 | [Saved Media to Reviewable Knowledge](https://github.com/omid511/ig-sync) | An evidence-backed finding becomes a candidate for a reusable agent skill. | [Video](https://github.com/omid511/ig-sync/releases/download/v0.1.0/demo.mp4) |
