@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/neural-pulse-lattice.svg" alt="Omid Mohebkhani" width="100%" />
+  <img src="./assets/neural-pulse-lattice.svg" alt="Omid Mohebkhani — AI Engineer & Data Science" width="100%" />
 </p>
 
 <p align="center">
@@ -10,26 +10,32 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,fastapi,sklearn,postgres,docker,linux&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,fastapi,sklearn,postgres,docker,linux&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,sklearn,postgres,docker,linux&theme=dark" alt="Python, PyTorch, FastAPI, Scikit-Learn, PostgreSQL, Docker, Linux" height="38" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img src="./assets/stack-dark.svg" alt="Python, PyTorch, FastAPI, Scikit-Learn, PostgreSQL, Redis, Docker, Linux" height="44" />
   </picture>
 </p>
 
-<br />
+### Hi, I'm Omid
 
-AI Engineer at **AIRA** · M.Sc. Data Science student at Tarbiat Modares University. Building retrieval systems, document AI, and applied ML tools in Python.
+I'm an AI Engineer at **AIRA** and an M.Sc. Data Science student at **Tarbiat Modares University** in Tehran.
 
-<br />
+Most of my work sits at the boundary between ML models and software people can actually rely on — citation-grounded retrieval systems, bilingual (Persian / English) OCR and document extraction with human review, small-model fine-tuning, and applied ML tools in Python.
+
+- **Working on** — production RAG, document AI, and LLM workflows at **AIRA**
+- **Studying** — M.Sc. in Data Science at **Tarbiat Modares University**
+- **Building here** — local-first retrieval, structured extraction with QA, and applied ML / decision tooling
+- **Reach out** — always open to interesting engineering collaborations or focused AI builds via [LinkedIn](https://www.linkedin.com/in/omid-mohebkhani/) or [email](mailto:omid511.orm@gmail.com)
+
+### Selected Projects
 
 <div align="center">
   <a href="https://github.com/omid511/cite-rag"><img src="./assets/cards/cite-rag.png" width="49%" alt="cite-rag" /></a>&nbsp;<a href="https://github.com/omid511/pdf-extract-qa"><img src="./assets/cards/pdf-extract-qa.png" width="49%" alt="pdf-extract-qa" /></a><br />
   <a href="https://github.com/omid511/inquiry-desk"><img src="./assets/cards/inquiry-desk.png" width="49%" alt="inquiry-desk" /></a>&nbsp;<a href="https://github.com/omid511/saas-churn-roi"><img src="./assets/cards/saas-churn-roi.png" width="49%" alt="saas-churn-roi" /></a>
 </div>
 
-<br />
+### More Builds
 
-**Also built**
 - [**qwen3-1.7b-finetune-customer-support**](https://github.com/omid511/qwen3-1.7b-finetune-customer-support) — QLoRA fine-tuned 1.7B support model runnable on CPU
 - [**operations-queue-triage**](https://github.com/omid511/operations-queue-triage) — CSV/XLSX backlog ingestion, SLA priority scoring, and audit history
 - [**ig-sync**](https://github.com/omid511/ig-sync) — local Whisper + frame sampling pipeline turning saved media into a knowledge graph
