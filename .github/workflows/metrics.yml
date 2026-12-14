@@ -21,9 +21,10 @@ jobs:
         with:
           filename: assets/metrics.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          user: omid511
           base: header, repositories
           config_timezone: Asia/Tehran
-          config_repositories_affiliations: owner
+          repositories_affiliations: owner
           repositories_forks: no
           template: classic
           plugin_languages: yes
