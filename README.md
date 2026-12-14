@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/omid-mohebkhani/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=161b22&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI+PHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4=" alt="LinkedIn" /></a>
   <a href="https://huggingface.co/omid5"><img src="https://img.shields.io/badge/Hugging_Face-omid5-FFD21E?style=for-the-badge&logo=huggingface&logoColor=FFD21E&labelColor=161b22" alt="Hugging Face" /></a>
-  <a href="mailto:omid511.orm@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22" alt="Gmail" /></a>
+  <a href="mailto:omid.mohebkhani@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22" alt="Gmail" /></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@ I build retrieval pipelines with source citations, bilingual (Persian / English)
 - **Working on:** production RAG, document AI, and LLM services at **AIRA**
 - **Studying:** M.Sc. in Data Science at **Tarbiat Modares University**
 - **Building here:** local-first search and RAG, OCR with human review, and applied ML / causal tools
-- **Contact:** open to engineering collaborations and scoped AI builds on [LinkedIn](https://www.linkedin.com/in/omid-mohebkhani/) or by [email](mailto:omid511.orm@gmail.com)
+- **Contact:** open to engineering collaborations and scoped AI builds on [LinkedIn](https://www.linkedin.com/in/omid-mohebkhani/) or by [email](mailto:omid.mohebkhani@gmail.com)
 
 ### Selected Projects
 
