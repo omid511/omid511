@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/neural-pulse-lattice.svg" alt="Omid Mohebkhani" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Omid Mohebkhani" width="100%" />
 </p>
 
 <p align="center">
@@ -9,11 +9,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img src="./assets/stack-dark.svg" alt="Python, PyTorch, FastAPI, Scikit-Learn, PostgreSQL, Redis, Docker, Linux" height="44" />
-  </picture>
+  <img src="./assets/stack-dark.svg" alt="Python, PyTorch, FastAPI, Scikit-Learn, PostgreSQL, Redis, Docker, Linux" height="44" />
 </p>
 
 ### Hi, I'm Omid
