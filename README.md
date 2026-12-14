@@ -23,14 +23,14 @@ I build retrieval pipelines with source citations, bilingual (Persian / English)
 - **Building here:** local-first search and RAG, OCR with human review, and applied ML / causal tools
 - **Contact:** open to engineering collaborations and scoped AI builds on [LinkedIn](https://www.linkedin.com/in/omid-mohebkhani/) or by [email](mailto:omid.mohebkhani@gmail.com)
 
-### Selected Projects
+### Some of my work
 
 <div align="center">
   <a href="https://github.com/omid511/cite-rag"><img src="./assets/cards/cite-rag.png" width="49%" alt="cite-rag" /></a>&nbsp;<a href="https://github.com/omid511/pdf-extract-qa"><img src="./assets/cards/pdf-extract-qa.png" width="49%" alt="pdf-extract-qa" /></a><br />
   <a href="https://github.com/omid511/inquiry-desk"><img src="./assets/cards/inquiry-desk.png" width="49%" alt="inquiry-desk" /></a>&nbsp;<a href="https://github.com/omid511/saas-churn-roi"><img src="./assets/cards/saas-churn-roi.png" width="49%" alt="saas-churn-roi" /></a>
 </div>
 
-### More Builds
+### Also built
 
 - [**qwen3-1.7b-finetune-customer-support**](https://github.com/omid511/qwen3-1.7b-finetune-customer-support): QLoRA fine-tuned 1.7B support model runnable on CPU
 - [**operations-queue-triage**](https://github.com/omid511/operations-queue-triage): CSV/XLSX backlog ingestion, SLA priority scoring, and audit history
