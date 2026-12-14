@@ -37,3 +37,9 @@ I build retrieval pipelines with source citations, bilingual (Persian / English)
 - [**ig-sync**](https://github.com/omid511/ig-sync): local Whisper + frame sampling pipeline turning saved media into a knowledge graph
 - [**ab-causal-bench**](https://github.com/omid511/ab-causal-bench): experiment integrity checks (SRM), CUPED, sequential monitoring, and uplift
 - [**maintenance-ops-desk**](https://github.com/omid511/maintenance-ops-desk): tenant and operator service queue with immutable lifecycle events
+
+### Activity
+
+<p align="center">
+  <img src="./assets/activity-metrics.svg" alt="GitHub activity and language breakdown" width="100%" />
+</p>
