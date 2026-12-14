@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 34" width="960" height="34">
-  <rect x="0" y="11" width="24" height="14" rx="3" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="1"/>
-  <text x="12" y="21.5" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" font-weight="700">02</text>
-  <text x="34" y="22" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="1.4">MORE PRODUCTION &amp; APPLIED ML</text>
-  <line x1="355" y1="18" x2="735" y2="18" stroke="#232c3d" stroke-width="1"/>
-  <text x="960" y="21.5" text-anchor="end" fill="#6e7c91" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" letter-spacing="0.8">PYTHON · DATA SCIENCE · OPS</text>
-</svg>
