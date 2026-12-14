@@ -1,0 +1,38 @@
+name: GitHub Metrics
+
+on:
+  schedule:
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/metrics.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          base: header, repositories
+          config_timezone: Asia/Tehran
+          config_repositories_affiliations: owner
+          repositories_forks: no
+          template: classic
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_sections: most-used
+          plugin_languages_ignored: c, c++, cmake, makefile, html, css, typescript, javascript
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          config_display: large
+          config_output: svg
+          committer_branch: main
+          committer_message: "chore: update github metrics"
