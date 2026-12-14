@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/neural-pulse-lattice.svg" alt="Omid Mohebkhani — AI Engineer & Data Science" width="100%" />
+  <img src="./assets/neural-pulse-lattice.svg" alt="Omid Mohebkhani" width="100%" />
 </p>
 
 <p align="center">
@@ -20,12 +20,12 @@
 
 I'm an AI Engineer at **AIRA** and an M.Sc. Data Science student at **Tarbiat Modares University** in Tehran.
 
-Most of my work sits at the boundary between ML models and software people can actually rely on — citation-grounded retrieval systems, bilingual (Persian / English) OCR and document extraction with human review, small-model fine-tuning, and applied ML tools in Python.
+I build retrieval pipelines with source citations, bilingual (Persian / English) OCR and document extraction workflows, small-model fine-tunes, and applied ML backends in Python.
 
-- **Working on** — production RAG, document AI, and LLM workflows at **AIRA**
-- **Studying** — M.Sc. in Data Science at **Tarbiat Modares University**
-- **Building here** — local-first retrieval, structured extraction with QA, and applied ML / decision tooling
-- **Reach out** — always open to interesting engineering collaborations or focused AI builds via [LinkedIn](https://www.linkedin.com/in/omid-mohebkhani/) or [email](mailto:omid511.orm@gmail.com)
+- **Working on:** production RAG, document AI, and LLM services at **AIRA**
+- **Studying:** M.Sc. in Data Science at **Tarbiat Modares University**
+- **Building here:** local-first search and RAG, OCR with human review, and applied ML / causal tools
+- **Contact:** open to engineering collaborations and scoped AI builds on [LinkedIn](https://www.linkedin.com/in/omid-mohebkhani/) or by [email](mailto:omid511.orm@gmail.com)
 
 ### Selected Projects
 
@@ -36,8 +36,8 @@ Most of my work sits at the boundary between ML models and software people can a
 
 ### More Builds
 
-- [**qwen3-1.7b-finetune-customer-support**](https://github.com/omid511/qwen3-1.7b-finetune-customer-support) — QLoRA fine-tuned 1.7B support model runnable on CPU
-- [**operations-queue-triage**](https://github.com/omid511/operations-queue-triage) — CSV/XLSX backlog ingestion, SLA priority scoring, and audit history
-- [**ig-sync**](https://github.com/omid511/ig-sync) — local Whisper + frame sampling pipeline turning saved media into a knowledge graph
-- [**ab-causal-bench**](https://github.com/omid511/ab-causal-bench) — experiment integrity checks (SRM), CUPED, sequential monitoring, and uplift
-- [**maintenance-ops-desk**](https://github.com/omid511/maintenance-ops-desk) — tenant and operator service queue with immutable lifecycle events
+- [**qwen3-1.7b-finetune-customer-support**](https://github.com/omid511/qwen3-1.7b-finetune-customer-support): QLoRA fine-tuned 1.7B support model runnable on CPU
+- [**operations-queue-triage**](https://github.com/omid511/operations-queue-triage): CSV/XLSX backlog ingestion, SLA priority scoring, and audit history
+- [**ig-sync**](https://github.com/omid511/ig-sync): local Whisper + frame sampling pipeline turning saved media into a knowledge graph
+- [**ab-causal-bench**](https://github.com/omid511/ab-causal-bench): experiment integrity checks (SRM), CUPED, sequential monitoring, and uplift
+- [**maintenance-ops-desk**](https://github.com/omid511/maintenance-ops-desk): tenant and operator service queue with immutable lifecycle events
