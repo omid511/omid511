@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Omid Mohebkhani, AI Engineer at AIRA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Omid Mohebkhani, AI Engineer and Data Scientist">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b101b"/>
@@ -99,9 +99,9 @@
 
       <!-- Role & affiliation -->
       <text x="60" y="152" font-size="24" font-weight="500" fill="#93c5fd">
-        AI Engineer at <tspan fill="#fef3c7" font-weight="600">AIRA</tspan>
+        <tspan fill="#fef3c7" font-weight="600">AI Engineer &amp; Data Scientist</tspan>
         <tspan fill="#64748b">  ·  </tspan>
-        <tspan fill="#cbd5e1">M.Sc. Data Science, Tarbiat Modares University</tspan>
+        <tspan fill="#cbd5e1">M.Sc. Data Science, TMU</tspan>
       </text>
 
       <!-- Clean hairline divider -->
@@ -109,7 +109,7 @@
 
       <!-- Focus areas & location -->
       <text x="60" y="218" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace" font-size="18" fill="#e2e8f0" letter-spacing="0.2">
-        Retrieval &amp; RAG  <tspan fill="#64748b">/</tspan>  Document AI &amp; OCR  <tspan fill="#64748b">/</tspan>  Applied ML  <tspan fill="#64748b">·</tspan>  <tspan fill="#cbd5e1">Tehran · Remote</tspan>
+        Generative AI  <tspan fill="#64748b">/</tspan>  Applied ML &amp; Vision  <tspan fill="#64748b">/</tspan>  Data Science  <tspan fill="#64748b">·</tspan>  <tspan fill="#cbd5e1">Tehran · Remote</tspan>
       </text>
     </g>
   </g>

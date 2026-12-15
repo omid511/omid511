@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-banner.svg" alt="Omid Mohebkhani" width="100%" />
+  <img src="./assets/hero-banner-v2.svg" alt="Omid Mohebkhani" width="100%" />
 </p>
 
 <p align="center">
@@ -14,14 +14,14 @@
 
 ### Hi, I'm Omid
 
-I'm an AI Engineer at **AIRA** and an M.Sc. Data Science student at **Tarbiat Modares University** in Tehran.
+I'm an AI Engineer and Data Scientist, currently pursuing an M.Sc. in Data Science at **Tarbiat Modares University** in Tehran.
 
-I build retrieval pipelines with source citations, bilingual (Persian / English) OCR and document extraction workflows, small-model fine-tunes, and applied ML backends in Python.
+I work across generative AI, applied ML, computer vision, and data science in Python, focusing on practical systems with real evaluation rather than brittle demos.
 
-- **Working on:** production RAG, document AI, and LLM services at **AIRA**
+- **Focus:** production LLM/RAG systems, applied ML, computer vision, and data analytics
 - **Studying:** M.Sc. in Data Science at **Tarbiat Modares University**
-- **Building here:** local-first search and RAG, OCR with human review, and applied ML / causal tools
-- **Contact:** open to engineering collaborations and scoped AI builds on [LinkedIn](https://www.linkedin.com/in/omid-mohebkhani/) or by [email](mailto:omid.mohebkhani@gmail.com)
+- **Building here:** grounded RAG and document workflows, small-model fine-tuning, and applied ML / causal tools
+- **Contact:** open to AI/ML pipeline audits, workflow diagnostics, and scoped builds via [LinkedIn](https://www.linkedin.com/in/omid-mohebkhani/) or [email](mailto:omid.mohebkhani@gmail.com)
 
 ### Some of my work
 
